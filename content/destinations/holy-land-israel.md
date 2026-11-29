@@ -20,6 +20,7 @@ thingsToDo:
   - Float in the Dead Sea
   - Visit the Sea of Galilee
 travelTips:
+  - Visa-exempt travelers (including US citizens) must hold an approved ETA-IL before traveling to Israel — apply online at least 72 hours in advance
   - Dress modestly when visiting religious sites
   - Book guided tours for better understanding of historical context
   - Visit during shoulder season for better weather and fewer crowds
@@ -28,7 +29,7 @@ travelTips:
 quickFacts:
   "Best Time to Visit": "March-May, September-November"
   "Duration": "7-10 days recommended"
-  "Visa Required": "Depends on nationality"
+  "Visa Required": "Visa-exempt for many nationalities (incl. US) — ETA-IL approval required before travel"
   "Currency": "Israeli Shekel (ILS)"
   "Language": "Hebrew, Arabic, English"
 ---

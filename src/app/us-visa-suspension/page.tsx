@@ -1,8 +1,9 @@
 /**
  * US Visa Suspension Page
- * 
- * Information about the US State Department's pause on immigrant visa processing
- * for nationals from 75 countries effective January 21, 2026
+ *
+ * History of the US State Department's pause on immigrant visa issuance
+ * for nationals from 75 countries (January 21, 2026 – August 21, 2026).
+ * The pause was vacated by a federal court (CLINIC v. Rubio) and is no longer in effect.
  */
 
 'use client'
@@ -129,22 +130,22 @@ export default function USVisaSuspensionPage() {
             <div className="flex items-center justify-center gap-4 mb-6">
               <AlertTriangle className="h-12 w-12 md:h-16 md:w-16 text-red-500" />
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold heading-robotic text-gradient">
-                US IMMIGRANT VISA SUSPENSION
+                US IMMIGRANT VISA SUSPENSION — ENDED
               </h1>
             </div>
 
             <p className="text-lg md:text-xl text-white/70 max-w-3xl mx-auto leading-relaxed mb-4">
-              The US State Department has paused all Immigrant Visa processing for nationals from <span className="text-neon-cyan font-semibold">75 countries</span> effective <span className="text-neon-cyan font-semibold">January 21, 2026</span>, due to new public charge screening rules.
+              From <span className="text-neon-cyan font-semibold">January 21, 2026</span>, the US State Department paused immigrant visa <strong>issuance</strong> for nationals from <span className="text-neon-cyan font-semibold">75 countries</span> while it reviewed public charge screening. <strong>That pause is no longer in effect</strong> — a federal court vacated it on August 21, 2026, and the State Department has rescinded the policy.
             </p>
 
             <div className="flex items-center justify-center gap-6 mt-6 text-sm text-white/60">
               <div className="flex items-center gap-2">
                 <Calendar className="h-4 w-4 text-neon-cyan" />
-                <span>Effective: January 21, 2026</span>
+                <span>In effect: January 21 – August 21, 2026</span>
               </div>
               <div className="flex items-center gap-2">
                 <Users className="h-4 w-4 text-neon-cyan" />
-                <span>75 Countries Affected</span>
+                <span>75 Countries Were Affected</span>
               </div>
             </div>
           </div>
@@ -159,17 +160,17 @@ export default function USVisaSuspensionPage() {
               <AlertTriangle className="h-8 w-8 text-red-500 flex-shrink-0 mt-1" />
               <div className="flex-1">
                 <h2 className="text-2xl font-bold heading-robotic text-white mb-4">
-                  IMPORTANT INFORMATION
+                  UPDATE — THIS PAUSE IS NO LONGER IN EFFECT
                 </h2>
                 <div className="space-y-3 text-white/90 leading-relaxed">
                   <p>
-                    <span className="font-semibold text-neon-cyan">What&apos;s Affected:</span> This pause affects <strong>immigrant visas only</strong> (green cards processed abroad). <strong>Nonimmigrant visas</strong> like tourist, student, or work visas are technically exempt from this specific order, but expect extreme delays due to increased scrutiny.
+                    <span className="font-semibold text-neon-cyan">What Was Affected:</span> The pause covered <strong>immigrant visa issuance only</strong> (green cards processed abroad). It never paused all processing: applicants could still submit applications and attend interviews, no immigrant visas were revoked, and <strong>nonimmigrant visas</strong> like tourist, student, or work visas were not covered by it.
                   </p>
                   <p>
-                    <span className="font-semibold text-neon-cyan">What This Means:</span> Nationals from these 75 countries may still attend interviews and submit applications, but <strong>no immigrant visas will be issued</strong> during the suspension period.
+                    <span className="font-semibold text-neon-cyan">What Happened Next:</span> On <strong>August 21, 2026</strong>, the US District Court for the Southern District of New York <strong>vacated the pause</strong> in <em>CLINIC v. Rubio</em>, and the State Department rescinded its guidance — the pause is <strong>no longer applied</strong> and immigrant visa cases are decided individually again. The US government has appealed the ruling, so check travel.state.gov for the latest status.
                   </p>
                   <p>
-                    <span className="font-semibold text-neon-cyan">Exception:</span> Dual nationals who apply using a valid passport from a country <strong>not on this list</strong> are exempt from this suspension.
+                    <span className="font-semibold text-neon-cyan">Exception (while it lasted):</span> Dual nationals who applied using a valid passport from a country <strong>not on this list</strong> were exempt from the pause.
                   </p>
                 </div>
               </div>
@@ -198,7 +199,7 @@ export default function USVisaSuspensionPage() {
             </div>
             <p className="text-center text-white/60 text-sm mt-3">
               {filteredCountries.length === AFFECTED_COUNTRIES.length 
-                ? 'Showing all 75 affected countries'
+                ? 'Showing all 75 formerly affected countries'
                 : `Showing ${filteredCountries.length} of ${AFFECTED_COUNTRIES.length} countries`
               }
             </p>
@@ -246,7 +247,7 @@ export default function USVisaSuspensionPage() {
                   <div>
                     <h3 className="font-semibold text-neon-cyan mb-2">Next Steps</h3>
                     <p className="text-sm">
-                      If you&apos;re from one of these countries and have an immigrant visa application in process, contact your nearest US embassy or consulate for guidance. Monitor official updates from the State Department for when processing resumes.
+                      If you&apos;re from one of these countries and have an immigrant visa application in process, contact your nearest US embassy or consulate about your case. Immigrant visa issuance is again decided on an individual, case-by-case basis — and because the court ruling has been appealed, verify the current status with the State Department before making plans.
                     </p>
                   </div>
                   <div>

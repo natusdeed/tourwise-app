@@ -10,7 +10,7 @@ import { pageMeta } from '@/lib/site'
 export const metadata: Metadata = pageMeta({
   title: 'US Immigrant Visa Suspension | TourWiseAI',
   description:
-    'Countries affected by the US immigrant visa suspension effective January 21, 2026, and screening notes.',
+    'The US immigrant visa pause for 75 countries (Jan 21 – Aug 21, 2026) was vacated by a federal court in CLINIC v. Rubio and is no longer in effect.',
   path: '/us-visa-suspension',
 })
 

@@ -1196,7 +1196,7 @@ export const DESTINATION_GUIDES: DestinationGuideContent[] = [
       {
         heading: 'Safety and entry',
         paragraphs: [
-          'Confirm entry, passport, and health rules on the US State Department Kenya page and the CDC travel page, then with the Kenyan mission for your nationality. This guide does not list visa fees or vaccine rules as facts.',
+          'Kenya requires most visitors, including US citizens, to hold an approved eTA before travel — apply online at etakenya.go.ke; there is no visa on arrival. Confirm entry, passport, and health rules on the US State Department Kenya page and the CDC travel page, then with the Kenyan mission for your nationality. This guide does not list visa fees or vaccine rules as facts.',
           'Follow lodge guidance on walking after dark, vehicle safety, and distance from wildlife. Keep valuables secure in Nairobi traffic.',
         ],
       },

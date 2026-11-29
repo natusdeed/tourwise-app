@@ -20,6 +20,8 @@ thingsToDo:
   - Experience full moon parties (Koh Phangan)
   - Visit elephant sanctuaries
 travelTips:
+  - Submit the free Thailand Digital Arrival Card (TDAC) online within 3 days before arrival — mandatory since 1 May 2025 (tdac.immigration.go.th)
+  - Visa-exempt stays can be extended once by up to 30 days at a Thai immigration office (fee 1,900 baht) — the extension is solely at the immigration officer's discretion, so never count on it when booking
   - Street food is safe and delicious
   - Use local transportation (buses, trains)
   - Stay in hostels or guesthouses
@@ -28,7 +30,7 @@ travelTips:
 quickFacts:
   "Best Time to Visit": "November to March (cool season)"
   "Duration": "2-4 weeks recommended"
-  "Visa Required": "30-day visa-free for many nationalities"
+  "Visa Required": "30-day visa-free for many nationalities (rule in force since 15 Sep 2026); Thailand Digital Arrival Card (TDAC) required"
   "Currency": "Thai Baht (THB)"
   "Language": "Thai, English in tourist areas"
 ---

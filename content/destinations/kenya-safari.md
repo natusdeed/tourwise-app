@@ -20,6 +20,7 @@ thingsToDo:
   - Hot air balloon safari over the savanna
   - Bird watching in Lake Nakuru
 travelTips:
+  - Apply for your Kenya eTA online at least 3 working days before travel — it is checked before boarding
   - Book accommodations well in advance, especially during migration season
   - Bring binoculars and a good camera with zoom lens
   - Pack layers for early morning game drives
@@ -28,7 +29,7 @@ travelTips:
 quickFacts:
   "Best Time to Visit": "June to October (dry season)"
   "Duration": "7-14 days recommended"
-  "Visa Required": "Yes (e-visa available)"
+  "Visa Required": "eTA required — apply online before travel ($30); no visa on arrival"
   "Currency": "Kenyan Shilling (KES)"
   "Language": "English, Swahili"
 ---

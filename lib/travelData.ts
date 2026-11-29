@@ -45,7 +45,7 @@ export const COUNTRY_DATA: Record<string, CountryInfo> = {
     passport: {
       officialUrl: 'https://immigration.gov.ng',
       processingTime: '2-4 weeks (standard), 1-2 weeks (express)',
-      cost: '₦35,000 (32-page), ₦70,000 (64-page)',
+      cost: '₦100,000 (32-page), ₦200,000 (64-page)',
       guideMarkdown: `# Nigeria Passport Application Guide
 
 ## Overview
@@ -70,8 +70,9 @@ The Nigerian passport is issued by the Nigeria Immigration Service (NIS). This g
 - **Emergency Processing**: 3-5 working days (limited availability)
 
 ## Fees (2026)
-- 32-page passport: ₦35,000
-- 64-page passport: ₦70,000
+- 32-page passport: ₦100,000
+- 64-page passport: ₦200,000
+(Official NIS fees for applications made in Nigeria, in force since 1 September 2025. Fees for applications made abroad are unchanged: $150 for the 32-page passport and $230 for the 64-page passport.)
 - Express service: Additional ₦15,000
 
 ## Important Notes
@@ -103,8 +104,10 @@ If renewing an expired passport, submit your old passport along with the renewal
 ## Overview
 Visa requirements for entering Nigeria vary based on your nationality and purpose of visit. This guide provides general information for travelers.
 
+**The current system (since 1 May 2025):** Short-visit visas are issued as **e-Visas**. Applications are completed entirely online and the approval is sent by email — there is no embassy submission or passport collection for these visas. **Visa on Arrival has been discontinued.**
+
 ## Visa Types
-1. **Tourist Visa**: For leisure and sightseeing (30-90 days)
+1. **Tourist Visa (e-Visa)**: For leisure and sightseeing. The e-Visa is valid for 90 days from the date of issue and allows a stay of up to 30 days, single entry
 2. **Business Visa**: For business meetings and conferences
 3. **Transit Visa**: For travelers passing through Nigeria
 4. **Diplomatic/Official Visa**: For government officials
@@ -124,24 +127,19 @@ All visa applicants typically need:
 Citizens of ECOWAS member states can enter Nigeria without a visa for stays up to 90 days. Check current visa-free agreements before traveling.
 
 ## Processing Times
-- **Standard Processing**: 5-10 working days
-- **Express Processing**: 2-3 working days (additional fees apply)
-- **Emergency Processing**: 24-48 hours (subject to approval)
+- **e-Visa Processing**: Approval is sent by email within 48 hours of a completed online application
 
 ## Application Process
 1. Complete online application at [Nigeria Immigration Service](https://immigration.gov.ng/visa)
 2. Upload required documents
 3. Pay visa fees online
 4. Schedule appointment (if required)
-5. Submit documents at embassy/consulate
-6. Track application status
-7. Collect visa or receive via courier
+5. Receive your e-Visa approval by email
+6. Complete the online landing and exit cards (LeCard) before you travel
+7. Travel with a printed copy of your e-Visa approval
 
-## Fees (Approximate, 2026)
-- Tourist Visa (Single Entry): $75 - $150
-- Tourist Visa (Multiple Entry): $150 - $250
-- Business Visa: $100 - $200
-- Express Processing: Additional $50 - $100
+## Fees
+Fees vary by nationality and visa category, and the Nigeria Immigration Service does not publish a single fee table. Check the exact fee for your passport on the official NIS e-Visa portal before applying — do not rely on third-party fee tables.
 
 ## Important Notes
 - Yellow fever vaccination is mandatory for all travelers
@@ -154,23 +152,18 @@ Citizens of ECOWAS member states can enter Nigeria without a visa for stays up t
     },
     embassies: [
       {
-        city: 'Abuja',
-        address: 'Plot 753, Diplomatic Drive, Central Business District, Abuja, Nigeria',
-        mapLink: 'https://maps.google.com/?q=7.4951,5.6183',
-      },
-      {
-        city: 'Lagos',
-        address: '11 Kofo Abayomi Street, Victoria Island, Lagos, Nigeria',
-        mapLink: 'https://maps.google.com/?q=6.4281,3.4219',
+        city: 'Washington, D.C.',
+        address: 'Embassy of Nigeria, 3519 International Court NW, Washington, DC 20008, United States',
+        mapLink: 'https://maps.google.com/?q=Embassy+of+Nigeria,+3519+International+Court+NW,+Washington,+DC+20008',
       },
     ],
     updates: [
       {
-        id: 'nigeria-critical-visa-suspension-2026-01-15',
-        date: '2026-01-15',
-        title: '🇺🇸 US Suspends Immigrant Visas (Green Cards)',
-        summary: 'The US State Department has paused all Immigrant Visa processing for Nigerian nationals effective Jan 21, 2026, due to new public charge screening rules. Tourist and Student visas are technically exempt from this specific order but expect extreme delays. Official source: https://travel.state.gov/content/travel/en/News/visas-news.html',
-        type: 'Critical',
+        id: 'nigeria-visa-pause-vacated-2026-08-21',
+        date: '2026-08-21',
+        title: '🇺🇸 US Immigrant Visa Pause Struck Down by Federal Court',
+        summary: 'Update (21 Aug 2026): The US immigrant visa issuance pause for Nigerian nationals — in effect from 21 Jan 2026 — was vacated by a federal court on 21 August 2026 (CLINIC v. Rubio), and the State Department has confirmed the pause is no longer applied. Immigrant visa cases are again decided individually. The pause only ever covered immigrant visa issuance; tourist and student visas were not covered. The US government has appealed the ruling, so verify the current status before relying on this. Official source: https://travel.state.gov/content/travel/en/News/visas-news/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html',
+        type: 'Info',
       },
       {
         id: '1',
@@ -194,7 +187,7 @@ Citizens of ECOWAS member states can enter Nigeria without a visa for stays up t
     flagEmoji: '🇺🇸',
     passport: {
       officialUrl: 'https://travel.state.gov/content/travel/en/passports.html',
-      processingTime: '6-9 weeks (routine), 2-3 weeks (expedited)',
+      processingTime: '4-6 weeks (routine), 2-3 weeks (expedited)',
       cost: '$130 (booklet), $30 (card only), $160 (booklet + card)',
       guideMarkdown: `# United States Passport Application Guide
 
@@ -222,7 +215,7 @@ You can renew by mail if:
 - Has your current name (or you can legally document name change)
 
 ## Processing Times (2026)
-- **Routine Service**: 6-9 weeks from receipt
+- **Routine Service**: 4-6 weeks from receipt
 - **Expedited Service**: 2-3 weeks from receipt (additional $60 fee)
 - **Emergency Travel**: 1-2 business days (by appointment only, additional fees apply)
 
@@ -287,7 +280,7 @@ Most foreign nationals need a visa to enter the United States. This guide provid
 6. **O-1 Extraordinary Ability Visa**: For individuals with extraordinary abilities
 
 ## Visa Waiver Program (VWP)
-Citizens of 40+ countries can travel to the U.S. without a visa for stays up to 90 days using ESTA (Electronic System for Travel Authorization). ESTA costs $21 and is valid for 2 years.
+Citizens of 40+ countries can travel to the U.S. without a visa for stays up to 90 days using ESTA (Electronic System for Travel Authorization). ESTA costs $40.27 (the FY2026 fee) and is valid for 2 years.
 
 ## General Requirements
 All visa applicants need:
@@ -331,9 +324,9 @@ All visa applicants need:
 
 ## Fees (2026)
 - **Nonimmigrant Visa (B, F, J, etc.)**: $185
-- **Petition-Based Visas (H, L, O, etc.)**: $190 (petition fee) + $185 (visa fee)
+- **Petition-Based Visas (H, L, O, etc.)**: $205
 - **K Visa (Fiancé/e)**: $265
-- **ESTA (Visa Waiver)**: $21
+- **ESTA (Visa Waiver)**: $40.27
 
 ## Visa Denial
 Common reasons for denial:
@@ -354,32 +347,17 @@ Common reasons for denial:
     },
     embassies: [
       {
-        city: 'Washington, D.C.',
-        address: '2201 C Street NW, Washington, D.C. 20520, United States',
-        mapLink: 'https://maps.google.com/?q=38.8977,-77.0365',
-      },
-      {
-        city: 'New York',
-        address: '799 United Nations Plaza, New York, NY 10017, United States',
-        mapLink: 'https://maps.google.com/?q=40.7489,-73.9680',
-      },
-      {
-        city: 'Los Angeles',
-        address: '11000 Wilshire Boulevard, Los Angeles, CA 90024, United States',
-        mapLink: 'https://maps.google.com/?q=34.0522,-118.2437',
-      },
-      {
-        city: 'Chicago',
-        address: '77 West Wacker Drive, Chicago, IL 60601, United States',
-        mapLink: 'https://maps.google.com/?q=41.8781,-87.6298',
+        city: 'London',
+        address: 'U.S. Embassy London, 33 Nine Elms Lane, London SW11 7US, United Kingdom',
+        mapLink: 'https://maps.google.com/?q=U.S.+Embassy+London,+33+Nine+Elms+Lane,+London+SW11+7US',
       },
     ],
     updates: [
       {
         id: '3',
         date: '2026-01-20',
-        title: 'New passport processing times announced - expect 6-9 weeks for routine service',
-        summary: 'The U.S. Department of State has updated standard passport processing times. Routine service now takes 6-9 weeks, while expedited service takes 2-3 weeks. Additional fees apply for expedited processing.',
+        title: 'New passport processing times announced - expect 4-6 weeks for routine service',
+        summary: 'The U.S. Department of State has updated standard passport processing times. Routine service now takes 4-6 weeks, while expedited service takes 2-3 weeks. Additional fees apply for expedited processing.',
         type: 'Info',
       },
       {
@@ -421,25 +399,22 @@ Common reasons for denial:
         'Yellow fever vaccination certificate',
         'Return/onward ticket',
       ],
-      guideMarkdown: `# Ghana Visa Requirements Guide\n\n## Overview\nMost travelers need a Ghanaian visa arranged **before** departure. Ghana has sharply limited visa-on-arrival — do not assume you can get one at Kotoka International Airport. Apply through the Ghanaian embassy or consulate covering your jurisdiction, or the official online portal where available.\n\n## Visa Types\n1. **Tourist Visa**: For leisure and sightseeing, typically single entry\n2. **Business Visa**: For meetings, conferences, and commercial visits\n3. **Transit Visa**: For passing through Ghana to a third country\n4. **Multiple-Entry Visa**: For frequent travelers (harder to obtain, requires justification)\n\n## General Requirements\nAll visa applicants typically need:\n- Valid passport (minimum 6 months validity beyond travel dates)\n- Completed visa application form\n- Recent passport photographs (white background)\n- Proof of financial means (recent bank statements)\n- Confirmed travel itinerary and return/onward ticket\n- Hotel reservation or a host invitation letter with the host's Ghanaian ID\n- Yellow fever vaccination certificate (mandatory)\n\n## Visa-Free and Visa-Exempt Travelers\n- Citizens of ECOWAS member states: visa-free for stays up to 90 days\n- A small number of additional nationalities have visa-free or visa-on-arrival arrangements — verify for your passport, as these lists change\n\n## Processing Times\n- **Standard Processing**: 5-10 working days at most missions\n- **Express Processing**: 2-3 working days where offered (additional fees apply)\n- Apply at least 3-4 weeks before travel; December demand spikes with diaspora holiday travel\n\n## Application Process\n1. Complete the application on the official portal or embassy website\n2. Upload/prepare all supporting documents\n3. Pay the visa fee (non-refundable)\n4. Attend an in-person appointment if required by your mission\n5. Submit your passport for visa affixing\n6. Collect your passport or receive it by courier\n\n## Important Notes\n- Yellow fever vaccination is mandatory — carry the certificate; it is checked\n- Single-entry visas are the norm; do not plan a side trip to Togo or Côte d'Ivoire expecting to re-enter on the same visa unless you hold multiple entry\n- Requirements vary by embassy — the Ghana mission in Washington may ask for different supporting documents than the one in London\n- Visa fees are non-refundable even if refused\n\n**Note**: Visa policy changes frequently. Always verify current requirements with the Ghanaian embassy or consulate in your country before booking non-refundable travel.`,
+      guideMarkdown: `# Ghana Visa Requirements Guide\n\n## Overview\nMost travelers need a Ghanaian visa arranged **before** departure. Ghana has **abolished visa-on-arrival**: since 25 May 2026, visas are issued through the official Ghana e-Visa portal (evisa.immigration.gov.gh), operated by the Ghana Immigration Service. Do not plan to get a visa on arrival at Kotoka International Airport.\n\n## Visa Types\n1. **Tourist Visa**: For leisure and sightseeing, typically single entry\n2. **Business Visa**: For meetings, conferences, and commercial visits\n3. **Transit Visa**: For passing through Ghana to a third country\n4. **Multiple-Entry Visa**: e-Visa issuance is generally single-entry — check the e-Visa portal for the current multiple-entry options\n\n## General Requirements\nAll visa applicants typically need:\n- Valid passport (minimum 6 months validity beyond travel dates)\n- Completed visa application form\n- Recent passport photographs (white background)\n- Proof of financial means (recent bank statements)\n- Confirmed travel itinerary and return/onward ticket\n- Hotel reservation or a host invitation letter with the host's Ghanaian ID\n- Yellow fever vaccination certificate (mandatory)\n\n## Visa-Free and Visa-Exempt Travelers\n- Citizens of ECOWAS member states: visa-free for stays up to 90 days\n- Citizens of other African countries: since 25 May 2026, all African passport holders qualify for visa-free or fee-free e-Visa/ETA entry — confirm your category on the official e-Visa portal\n- Other nationalities: check your category on the official e-Visa portal, as exemption lists change\n\n## Processing Times\n- **e-Visa Processing**: Decisions are issued electronically — the portal targets roughly 48-96 hours for a completed application\n- Apply at least 3-4 weeks before travel; December demand spikes with diaspora holiday travel\n\n## Application Process\n1. Complete your application on the official e-Visa portal (evisa.immigration.gov.gh)\n2. Upload all supporting documents online\n3. Pay the visa fee online\n4. Receive your e-Visa approval electronically\n5. Travel with a printed copy of your e-Visa approval and your supporting documents\n\n## Important Notes\n- Yellow fever vaccination is mandatory — carry the certificate; it is checked\n- Single-entry visas are the norm; do not plan a side trip to Togo or Côte d'Ivoire expecting to re-enter on the same visa unless you hold multiple entry\n- Requirements can vary by nationality — follow the document checklist shown for your category on the e-Visa portal\n- Visa fees are non-refundable even if refused\n\n**Note**: Visa policy changes frequently. Always verify current requirements with the Ghanaian embassy or consulate in your country before booking non-refundable travel.`,
     },
     embassies: [
       {
-        city: 'Accra',
-        address: 'Passport Application Centre, Accra — verify current location on the official portal before visiting',
-      },
-      {
-        city: 'Kumasi',
-        address: 'Passport Application Centre, Kumasi — verify current location on the official portal before visiting',
+        city: 'Washington, D.C.',
+        address: 'Embassy of Ghana, 3512 International Drive NW, Washington, DC 20008, United States',
+        mapLink: 'https://maps.google.com/?q=Embassy+of+Ghana,+3512+International+Drive+NW,+Washington,+DC+20008',
       },
     ],
     updates: [
       {
-        id: 'ghana-critical-visa-suspension-2026-01-15',
-        date: '2026-01-15',
-        title: '🇺🇸 US Suspends Immigrant Visas (Green Cards)',
-        summary: 'The US State Department has paused all Immigrant Visa processing for Ghanaian nationals effective Jan 21, 2026, due to new public charge screening rules. Tourist and Student visas are technically exempt from this specific order but expect extreme delays. Official source: https://travel.state.gov/content/travel/en/News/visas-news.html',
-        type: 'Critical',
+        id: 'ghana-visa-pause-vacated-2026-08-21',
+        date: '2026-08-21',
+        title: '🇺🇸 US Immigrant Visa Pause Struck Down by Federal Court',
+        summary: 'Update (21 Aug 2026): The US immigrant visa issuance pause for Ghanaian nationals — in effect from 21 Jan 2026 — was vacated by a federal court on 21 August 2026 (CLINIC v. Rubio), and the State Department has confirmed the pause is no longer applied. Immigrant visa cases are again decided individually. The pause only ever covered immigrant visa issuance; tourist and student visas were not covered. The US government has appealed the ruling, so verify the current status before relying on this. Official source: https://travel.state.gov/content/travel/en/News/visas-news/immigrant-visa-processing-updates-for-nationalities-at-high-risk-of-public-benefits-usage.html',
+        type: 'Info',
       },
       {
         id: '6',
@@ -457,8 +432,8 @@ Common reasons for denial:
     passport: {
       officialUrl: 'https://www.gov.uk/browse/abroad/passports',
       processingTime: '3-6 weeks',
-      cost: '£93.50',
-      guideMarkdown: `# UK Passport Application Guide\n\n## Overview\nUK passports are issued by His Majesty's Passport Office (HMPO). Most adults apply online at GOV.UK — it is cheaper and faster than the paper form. First-time adult applicants need a countersignatory; renewals are simpler.\n\n## Application Methods\n1. **Online**: Apply at GOV.UK, upload a digital photo, pay by card — the fastest route\n2. **Paper form**: Available from Post Offices (costs more than online)\n3. **Fast Track**: 1-week service for renewals and first child passports, by appointment\n4. **Premium**: Same-day service for renewals at select passport offices (book ahead)\n\n## Required Documents\n- A digital or printed photo meeting the strict UK passport photo rules\n- Your old passport (for renewals)\n- Birth or adoption certificate (first-time applicants)\n- A countersignatory who has known you 2+ years (first adult applications)\n- Supporting documents if your name has changed (deed poll, marriage certificate)\n\n## Processing Times\n- **Standard online**: Around 3 weeks is typical; allow longer in spring/summer peaks\n- **1-week Fast Track**: Available for renewals and child first passports\n- **Same-day Premium**: Renewals only, limited appointments — book early\n\n## Important Notes\n- Photo rules are strict (plain background, no filters, specific dimensions) — most rejections are photo-related\n- Apply well before expiry if you travel often: many countries require 6 months validity, and some airlines enforce it\n- Track your application online with your reference number\n- Report lost or stolen passports immediately; a replacement counts as a first-time application in some respects\n\n**Note**: Fees change periodically. Always confirm the current fee on GOV.UK before paying.`,
+      cost: '£102 (online)',
+      guideMarkdown: `# UK Passport Application Guide\n\n## Overview\nUK passports are issued by His Majesty's Passport Office (HMPO). Most adults apply online at GOV.UK — it is cheaper and faster than the paper form. First-time adult applicants need a countersignatory; renewals are simpler.\n\n## Application Methods\n1. **Online**: Apply at GOV.UK, upload a digital photo, pay by card — the fastest route\n2. **Paper form**: Available from Post Offices (costs more than online)\n3. **Fast Track**: 1-week service for renewals and first child passports, by appointment\n4. **Premium**: Same-day service for renewals at select passport offices (book ahead)\n\n## Required Documents\n- A digital or printed photo meeting the strict UK passport photo rules\n- Your old passport (for renewals)\n- Birth or adoption certificate (first-time applicants)\n- A countersignatory who has known you 2+ years (first adult applications)\n- Supporting documents if your name has changed (deed poll, marriage certificate)\n\n## Processing Times\n- **Standard online**: Around 3 weeks is typical; allow longer in spring/summer peaks\n- **1-week Fast Track**: Available for renewals and child first passports\n- **Same-day Premium**: Renewals only, limited appointments — book early\n\n## Important Notes\n- Photo rules are strict (plain background, no filters, specific dimensions) — most rejections are photo-related\n- Apply well before expiry if you travel often: many countries require 6 months validity, and some airlines enforce it\n- Track your application online with your reference number\n- Report lost or stolen passports immediately; a replacement counts as a first-time application in some respects\n\n## Fees (from 8 April 2026)\n- **Standard adult passport**: £102 online / £115.50 by paper form\n- **Child passport**: £66.50 online / £80 by paper form\n\n**Note**: Fees change periodically. Always confirm the current fee on GOV.UK before paying.`,
     },
     visa: {
       officialUrl: 'https://www.gov.uk/browse/visas-immigration',
@@ -469,16 +444,13 @@ Common reasons for denial:
         'Proof of funds and accommodation (visa applicants)',
         'Return/onward ticket',
       ],
-      guideMarkdown: `# UK Visa Requirements Guide\n\n## The big change: ETA\nThe UK now requires an **Electronic Travel Authorisation (ETA)** for visitors who do not need a visa — including US citizens (since January 2025) and EU citizens (since April 2025). Apply via the official UK ETA app or GOV.UK **before** you book non-refundable travel. It is quick and cheap, but do not leave it to the last day — and avoid copycat websites charging multiples of the real fee.\n\n## Who needs what\n- **ETA nationalities** (US, EU/EEA, and others): ETA only, for tourism, business visits, and short study up to 6 months\n- **Visa-required nationalities**: Apply for a Standard Visitor visa online, then attend a biometrics appointment at a visa application centre\n- **EU citizens**: Post-Brexit, EU passports no longer grant automatic entry — ETA is required\n\n## Standard Visitor Visa\n1. Apply online at GOV.UK and pay the fee\n2. Book and attend a biometrics appointment (fingerprints and photo)\n3. Submit supporting documents: bank statements, employment letter, accommodation details, travel itinerary\n4. Typical processing: around 3 weeks from biometrics (priority services available in many countries)\n5. The vignette goes in your passport; the UK is moving to eVisas, so check how your status is recorded\n\n## General Requirements\n- Passport valid for your entire stay\n- Proof you will leave the UK (return ticket, ties to home country)\n- Proof of funds for the trip\n- Details of where you will stay\n\n## Important Notes\n- An ETA or visa does not guarantee entry — border officers make the final decision\n- Do not book non-refundable travel before your ETA or visa is approved\n- Overstaying kills future applications; the UK takes immigration history seriously\n- If refused, address the specific refusal reasons before reapplying\n\n**Note**: Immigration rules change. Always verify current requirements on GOV.UK before traveling.`,
+      guideMarkdown: `# UK Visa Requirements Guide\n\n## The big change: ETA\nThe UK now requires an **Electronic Travel Authorisation (ETA)** for visitors who do not need a visa — including US citizens (since January 2025) and EU citizens (since April 2025). Apply via the official UK ETA app or GOV.UK **before** you book non-refundable travel. It costs £20 per person (fee in force since 8 April 2026) and is usually decided quickly, but do not leave it to the last day — and avoid copycat websites charging multiples of the real fee.\n\n## Who needs what\n- **ETA nationalities** (US, EU/EEA, and others): ETA only, for tourism, business visits, and short study up to 6 months\n- **Visa-required nationalities**: Apply for a Standard Visitor visa online, then attend a biometrics appointment at a visa application centre\n- **EU citizens**: Post-Brexit, EU passports no longer grant automatic entry — ETA is required\n\n## Standard Visitor Visa\n1. Apply online at GOV.UK and pay the fee (£135 for a visit of up to 6 months, since 8 April 2026)\n2. Book and attend a biometrics appointment (fingerprints and photo)\n3. Submit supporting documents: bank statements, employment letter, accommodation details, travel itinerary\n4. Typical processing: around 3 weeks from biometrics (priority services available in many countries)\n5. The vignette goes in your passport; the UK is moving to eVisas, so check how your status is recorded\n\n## General Requirements\n- Passport valid for your entire stay\n- Proof you will leave the UK (return ticket, ties to home country)\n- Proof of funds for the trip\n- Details of where you will stay\n\n## Important Notes\n- An ETA or visa does not guarantee entry — border officers make the final decision\n- Do not book non-refundable travel before your ETA or visa is approved\n- Overstaying kills future applications; the UK takes immigration history seriously\n- If refused, address the specific refusal reasons before reapplying\n\n**Note**: Immigration rules change. Always verify current requirements on GOV.UK before traveling.`,
     },
     embassies: [
       {
-        city: 'London',
-        address: 'HMPO passport offices and UKVI centres — verify current locations on GOV.UK before visiting',
-      },
-      {
-        city: 'Regional',
-        address: 'Passport offices also operate in Glasgow, Liverpool, Durham, Belfast, Newport, and Peterborough — check GOV.UK for services at each',
+        city: 'Washington, D.C.',
+        address: 'British Embassy Washington, 3100 Massachusetts Avenue NW, Washington, DC 20008, United States',
+        mapLink: 'https://maps.google.com/?q=British+Embassy,+3100+Massachusetts+Avenue+NW,+Washington,+DC+20008',
       },
     ],
     updates: [
@@ -514,12 +486,9 @@ Common reasons for denial:
     },
     embassies: [
       {
-        city: 'Ottawa',
-        address: 'IRCC and Service Canada locations — verify current offices on canada.ca before visiting',
-      },
-      {
-        city: 'Nationwide',
-        address: 'Service Canada Centres in major cities handle passport applications — check canada.ca for the nearest location and hours',
+        city: 'Washington, D.C.',
+        address: 'Embassy of Canada, 501 Pennsylvania Avenue NW, Washington, DC 20001, United States',
+        mapLink: 'https://maps.google.com/?q=Embassy+of+Canada,+501+Pennsylvania+Avenue+NW,+Washington,+DC+20001',
       },
     ],
     updates: [

@@ -123,11 +123,11 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       'It is a classic beach-leisure route, which means pricing follows the North American holiday calendar: spring break and Christmas/New Year spike hard, while hurricane season (roughly June\u2013November) dips. The sweet spot is late April\u2013May and late November\u2013early December: warm water, thinner crowds, lower fares.',
     ],
     airlines:
-      'United (IAH\u2013CUN nonstop) and Southwest (HOU\u2013CUN nonstop) anchor the route, with American and others offering one-stop options via DFW, Charlotte, or Phoenix. Southwest includes two free checked bags \u2014 on a beach trip with dive gear or extra luggage, that alone can erase a fare difference. Always compare IAH and HOU: they are different airports with different airlines and often different prices.',
+      'United (IAH\u2013CUN nonstop) and Southwest (HOU\u2013CUN nonstop) anchor the route, with American and others offering one-stop options via DFW, Charlotte, or Phoenix. Southwest no longer includes free checked bags on most fares \u2014 since its 2025 policy change, checked bags cost extra on Basic, Choice, and Choice Preferred fares (currently $45 for the first bag and $55 for the second), and are included only on Choice Extra fares and for certain status and card holders. On a beach trip with dive gear or extra luggage, bag fees alone can erase a fare difference. Always compare IAH and HOU: they are different airports with different airlines and often different prices.',
     bestTimeToBook:
       'For peak dates (spring break, Christmas), book 3\u20136 months ahead. For off-peak travel, 4\u20138 weeks is usually plenty. If you are flexible, watch for fare drops in September\u2013October \u2014 that is when the deals appear, with the honest caveat that it is hurricane season, so buy travel insurance.',
     moneyTips: [
-      'Compare HOU vs IAH on total price, not base fare. Southwest\u2019s Hobby nonstops frequently win once bags are included.',
+      'Compare HOU vs IAH on total price, not base fare. Southwest\u2019s Hobby nonstops can still win on total price \u2014 but bags are no longer free on most fares, so add them before deciding.',
       'Price the flight and hotel separately before defaulting to a package \u2014 sometimes the bundle wins, sometimes it does not.',
       'US citizens need a valid passport book for Cancun (no visa for tourist visits under 180 days). Make sure it is valid for your entire stay.',
       'Travel insurance is worth it here specifically because of hurricane season \u2014 a $30 policy beats a $1,500 rebooking.',
@@ -149,7 +149,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       {
         question: 'Which Houston airport is better for Cancun?',
         answer:
-          'Both work well. Southwest at Hobby (HOU) often wins on total price with two free checked bags; United at IAH (George Bush Intercontinental) offers more daily frequency and schedule flexibility.',
+          'Both work well. Southwest at Hobby (HOU) often wins on total price, but checked bags are no longer free on most Southwest fares, so add bag fees before comparing; United at IAH (George Bush Intercontinental) offers more daily frequency and schedule flexibility.',
       },
       {
         question: 'Do I need a passport for Cancun?',
@@ -263,11 +263,11 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
     international: true,
     flightTime: 'About 9.5\u201310 hours nonstop',
     overview: [
-      'Houston to Paris is a leisure-and-honeymoon staple with thinner nonstop capacity than London \u2014 United\u2019s nonstop from IAH to CDG is the anchor, and its frequency varies by season, so one-stop routings via the US East Coast or European hubs do a lot of the work on this route.',
+      'Houston to Paris is a leisure-and-honeymoon staple with thinner nonstop capacity than London \u2014 Air France\u2019s daily nonstop from IAH to CDG (AF098/AF099) is the anchor, and one-stop routings via the US East Coast or European hubs do a lot of the work on this route.',
       'Paris rewards shoulder-season travel more than almost any European capital: April\u2013May and September\u2013October bring good weather, manageable crowds, and meaningfully lower fares than summer. Before you fly, check whether the EU\u2019s ETIAS travel authorisation is in force for your dates \u2014 implementation has been delayed multiple times, so verify close to departure rather than assuming either way.',
     ],
     airlines:
-      'United flies IAH\u2013CDG nonstop (verify seasonal frequency for your dates); Air France sells the route via its hubs and SkyTeam partners. One-stop via Newark, Atlanta, Amsterdam, or Frankfurt is common and often cheaper \u2014 KLM and Lufthansa frequently undercut the nonstop. One caution: make sure your ticket says CDG. Beauvais (BVA) is a low-cost outpost 85km from Paris \u2014 never accept a BVA routing unknowingly.',
+      'Air France flies IAH\u2013CDG nonstop, daily (AF098/AF099). United sells the route with one stop via its hubs and Star Alliance partners. One-stop via Newark, Atlanta, Amsterdam, or Frankfurt is common and often cheaper \u2014 KLM and Lufthansa frequently undercut the nonstop. One caution: make sure your ticket says CDG. Beauvais (BVA) is a low-cost outpost 85km from Paris \u2014 never accept a BVA routing unknowingly.',
     bestTimeToBook:
       'Summer: 3\u20136 months ahead. Shoulder season (Apr\u2013May, Sep\u2013Oct): 6\u201310 weeks is the sweet spot. Winter (Jan\u2013Feb, excluding Valentine\u2019s week): genuine deals appear 4\u20136 weeks out, and Paris in winter light is underrated.',
     moneyTips: [
@@ -288,7 +288,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       {
         question: 'Are there nonstop flights from Houston to Paris?',
         answer:
-          'United operates IAH to Paris CDG nonstop, though frequency varies by season \u2014 verify it is running on your dates. Otherwise, expect one stop via the US East Coast or a European hub, which is often cheaper anyway.',
+          'Air France operates the IAH to Paris CDG nonstop, daily (AF098/AF099). Otherwise, expect one stop via the US East Coast or a European hub, which is often cheaper anyway.',
       },
       {
         question: 'Do US citizens need a visa for Paris?',
@@ -317,7 +317,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       },
     ],
     bookingChecklist: [
-      'Verify United\u2019s nonstop is operating on your dates; otherwise price one-stop via AMS/FRA.',
+      'Price Air France\u2019s daily nonstop first; otherwise compare one-stop via AMS/FRA.',
       'Check ETIAS status for your travel dates before booking.',
       'Target shoulder season (Apr\u2013May, Sep\u2013Oct) for the best fare-to-experience ratio.',
       'Confirm your ticket says CDG, not Beauvais (BVA).',
@@ -333,17 +333,17 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
     destinationName: 'Rome, Italy',
     destinationAirport: 'Rome Fiumicino Airport (FCO)',
     international: true,
-    flightTime: 'About 10.5\u201311 hours nonstop when operating',
+    flightTime: 'About 10.5\u201311 hours nonstop',
     overview: [
-      'Houston to Rome runs on seasonal nonstop capacity \u2014 United has operated IAH\u2013FCO nonstop in peak seasons, so verify it is running on your dates \u2014 plus a deep bench of one-stop routings via the US East Coast and European hubs. It is a bucket-list route, which means summer demand is fierce and shoulder season is where the value lives.',
+      'Houston to Rome runs on ITA Airways\u2019 nonstop from IAH to FCO \u2014 the first-ever Rome\u2013Houston nonstop, launched 2 May 2026 (AZ636/637) \u2014 plus a deep bench of one-stop routings via the US East Coast and European hubs. It is a bucket-list route, which means summer demand is fierce and shoulder season is where the value lives.',
       'Rome in April\u2013May and September\u2013October is the sweet spot: warm enough for long evenings outside, cool enough for the Forum on foot, and priced below the June\u2013August peak. As with Paris, check whether the EU\u2019s ETIAS travel authorisation is in force for your dates before you fly.',
     ],
     airlines:
-      'United\u2019s seasonal IAH\u2013FCO nonstop is the only nonstop when it operates; otherwise expect one stop via Newark, Dulles, Frankfurt, Munich, or Amsterdam. ITA Airways, Lufthansa, and KLM all sell competitive one-stop routings. When the nonstop is not operating, do not overpay for a mediocre \u201Cdirect\u201D option \u2014 a well-timed one-stop via Munich or Frankfurt can be faster overall than a long layover elsewhere.',
+      'ITA Airways\u2019 IAH\u2013FCO nonstop (AZ636/637, launched 2 May 2026) is the only nonstop on the route. One-stop options run via Newark, Dulles, Frankfurt, Munich, or Amsterdam, and United, Lufthansa, and KLM all sell competitive one-stop routings. Do not overpay for the nonstop by default \u2014 a well-timed one-stop via Munich or Frankfurt can be better value overall.',
     bestTimeToBook:
-      'Summer: 4\u20136 months ahead, especially if you want the nonstop when it operates. Shoulder season (Apr\u2013May, Sep\u2013Oct): 8\u201312 weeks is the sweet spot. Winter: 4\u20136 weeks can yield genuine deals \u2014 Rome in winter light, without the crowds, is one of Europe\u2019s best-kept secrets.',
+      'Summer: 4\u20136 months ahead, especially if you want the ITA Airways nonstop. Shoulder season (Apr\u2013May, Sep\u2013Oct): 8\u201312 weeks is the sweet spot. Winter: 4\u20136 weeks can yield genuine deals \u2014 Rome in winter light, without the crowds, is one of Europe\u2019s best-kept secrets.',
     moneyTips: [
-      'If the nonstop is not on your dates, price one-stop via Munich, Frankfurt, or Amsterdam \u2014 often hundreds less per person.',
+      'Price one-stop via Munich, Frankfurt, or Amsterdam against the ITA Airways nonstop \u2014 often hundreds less per person.',
       'FCO to Rome: the Leonardo Express runs nonstop to Termini in about 32 minutes; the regional FL1 train is cheaper and stops at Trastevere and Ostiense, which is more useful depending on where your hotel is.',
       'Book Vatican Museums and Colosseum tickets in advance. On-site lines in season are brutal; the small booking fee beats two hours in the sun.',
       'Rome charges a tourist tax per person per night, paid at the hotel \u2014 budget a few euros per night so it is not a surprise.',
@@ -360,12 +360,12 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       {
         question: 'Are there nonstop flights from Houston to Rome?',
         answer:
-          'United has operated seasonal nonstop service between IAH and Rome Fiumicino \u2014 verify it is running on your dates, as it does not operate year-round. Otherwise, plan on one stop via the US East Coast or a European hub.',
+          'Yes \u2014 ITA Airways operates the only nonstop between IAH and Rome Fiumicino (AZ636/637), launched 2 May 2026. Otherwise, plan on one stop via the US East Coast or a European hub.',
       },
       {
         question: 'How long is the flight from Houston to Rome?',
         answer:
-          'About 10.5\u201311 hours nonstop when the seasonal service operates. One-stop routings typically run 13\u201318 hours total depending on the connection.',
+          'About 10.5\u201311 hours nonstop on ITA Airways. One-stop routings typically run 13\u201318 hours total depending on the connection.',
       },
       {
         question: 'When is the best time to visit Rome?',
@@ -389,7 +389,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       },
     ],
     bookingChecklist: [
-      'Verify whether United\u2019s seasonal nonstop operates on your dates; otherwise price one-stop via MUC/FRA/AMS.',
+      'Price ITA Airways\u2019 nonstop (AZ636/637) first; compare one-stop via MUC/FRA/AMS.',
       'Check ETIAS status for your travel dates.',
       'Target shoulder season (Apr\u2013May, Sep\u2013Oct) for the best experience per dollar.',
       'Confirm your ticket says FCO (Fiumicino), not Ciampino (CIA).',
@@ -415,7 +415,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
     bestTimeToBook:
       'Orlando pricing follows the school calendar: spring break, summer, and Christmas are peaks; September\u2013November (hurricane-season caveat) and January\u2013February are value season. For peak weeks, book 2\u20134 months ahead; off-peak, 3\u20136 weeks is usually fine.',
     moneyTips: [
-      'Do the ultra-low-cost total-price math: fare plus bag plus seat versus Southwest (two free bags included). For families, Southwest usually wins.',
+      'Do the ultra-low-cost total-price math: fare plus bag plus seat versus Southwest with its bag fees added (checked bags are no longer free on most Southwest fares since 2025). For families, Southwest often still wins \u2014 run the numbers.',
       'HOU vs IAH: Southwest\u2019s Hobby operation is often the cheapest all-in; United\u2019s IAH frequency wins for schedule flexibility and connections.',
       'MCO to Disney: compare rideshare and shuttles against a rental car based on where you are staying. Off-site hotels with free parking can make the rental car the winner.',
       'The Brightline train connects MCO to South Florida (including Miami) \u2014 worth knowing for combo trips.',
@@ -437,7 +437,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       {
         question: 'Which Houston airport should I use for Orlando?',
         answer:
-          'Southwest at Hobby (HOU) is often the cheapest all-in with two free bags; United at IAH offers more frequencies and better rebooking options. Spirit and Frontier serve both at various times \u2014 do the total-price math with bags.',
+          'Southwest at Hobby (HOU) is often the cheapest all-in once bag fees are added (checked bags are no longer free on most Southwest fares); United at IAH offers more frequencies and better rebooking options. Spirit and Frontier serve both at various times \u2014 do the total-price math with bags.',
       },
       {
         question: 'Are Spirit and Frontier worth it for Houston to Orlando?',
@@ -461,7 +461,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       },
     ],
     bookingChecklist: [
-      'Compare Southwest (HOU, bags included) vs United (IAH, frequency) vs ULCCs on total price with bags.',
+      'Compare Southwest (HOU) vs United (IAH, frequency) vs ULCCs on total price with all bag fees included.',
       'For spring break, summer, or Christmas, book 2\u20134 months ahead; off-peak, 3\u20136 weeks.',
       'Buy travel insurance for June\u2013November trips (hurricane season).',
       'Decide MCO\u2192hotel transport in advance: rental car, rideshare, or pre-booked shuttle.',
@@ -698,7 +698,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       'The nonstops are convenient but rarely the cheapest; one-stop routings via the West Coast (LAX, SFO, SEA) or via Taipei and Seoul often undercut them. Fares follow Japan\u2019s seasons hard: late March\u2013early April (sakura) and November (autumn color) are peak; June (rainy season) and late January\u2013February are the value windows.',
     ],
     airlines:
-      'ANA and United operate nonstop from IAH (mostly to Narita, some Haneda). One-stop options include American/JAL via Dallas, Delta/Korean Air via Seattle, EVA Air via Taipei, and Asiana via Seoul. Compare the nonstop against West Coast one-stops \u2014 the savings are often significant enough to justify the extra hours.',
+      'ANA operates the IAH nonstop \u2014 daily, and to Haneda (HND) only (NH113/NH114), not Narita. United sells Houston\u2013Tokyo itineraries that may use the same ANA-operated flight as a codeshare. One-stop options include American/JAL via Dallas, Delta/Korean Air via Seattle, EVA Air via Taipei, and Asiana via Seoul. Compare the nonstop against West Coast one-stops \u2014 the savings are often significant enough to justify the extra hours.',
     bestTimeToBook:
       'For cherry-blossom season (late Mar\u2013early Apr) and autumn foliage (Nov), book 3\u20135 months ahead \u2014 these sell out. For June (rainy season) or Jan\u2013Feb, 6\u201310 weeks is usually enough. Golden Week (late Apr\u2013early May) is Japan\u2019s domestic peak: avoid it unless that is your plan.',
     moneyTips: [
@@ -764,17 +764,17 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
     destinationName: 'Madrid, Spain',
     destinationAirport: 'Adolfo Su\u00e1rez Madrid\u2013Barajas Airport (MAD)',
     international: true,
-    flightTime: 'About 9\u201310 hours nonstop, or 13\u201318 hours with one stop',
+    flightTime: 'About 13\u201318 hours with one stop (there is no nonstop on this route)',
     overview: [
-      'Houston to Madrid is Texas\u2019s front door to Spain \u2014 Iberia flies it nonstop from IAH in about 9\u201310 hours, making it the fastest way from Houston to southwestern Europe. Madrid works as a destination in its own right and as a springboard: cheap intra-Europe flights fan out to Barcelona, Lisbon, Rome, and Morocco from here.',
+      'Houston to Madrid is Texas\u2019s front door to Spain. There is no nonstop flight on this route \u2014 every itinerary connects at least once, typically taking about 13\u201318 hours in total. Madrid works as a destination in its own right and as a springboard: cheap intra-Europe flights fan out to Barcelona, Lisbon, Rome, and Morocco from here.',
       'Fares follow the European summer calendar: June\u2013August is peak (and Madrid is genuinely hot), while November\u2013February is the value season \u2014 with the bonus of fewer crowds at the Prado and Royal Palace. Shoulder months (April\u2013May, September\u2013October) are the sweet spot for weather and price.',
     ],
     airlines:
-      'Iberia operates the nonstop from IAH. One-stop alternatives include American via Dallas or Philadelphia, United via Newark or Washington, and European carriers via London, Amsterdam, or Frankfurt. Compare the Iberia nonstop against one-stops \u2014 the premium is usually modest, making the nonstop an easy choice when schedules align.',
+      'No airline flies Houston\u2013Madrid nonstop. Iberia sells Houston\u2013Madrid only as a connecting itinerary. Other one-stop options include American via Dallas or Philadelphia, United via Newark or Washington, and European carriers via London, Amsterdam, or Frankfurt. With no nonstop to compare, judge one-stops on total travel time and connection length.',
     bestTimeToBook:
       'For summer (Jun\u2013Aug), book 2\u20134 months ahead. For winter (Nov\u2013Feb), 6\u20138 weeks is often enough. Shoulder season (Apr\u2013May, Sep\u2013Oct) rewards 2\u20133 months ahead with the best balance of weather and fares.',
     moneyTips: [
-      'The Iberia nonstop premium over one-stops is usually modest \u2014 price both, but do not assume the connection is much cheaper.',
+      'There is no nonstop premium to pay on this route \u2014 the best-value option is the one-stop with the shortest total travel time and a comfortable connection.',
       'Spain uses the euro. Get euros from ATMs on arrival (decline the conversion offer); airport exchange booths are the worst rate in the building.',
       'US passport holders do not need a visa for Schengen stays up to 90 days in any 180-day period.',
       'Madrid\u2019s Barajas airport is huge \u2014 allow 2+ hours for international connections, especially terminal changes.',
@@ -791,7 +791,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       {
         question: 'Is there a nonstop flight from Houston to Madrid?',
         answer:
-          'Yes \u2014 Iberia flies nonstop from IAH, about 9\u201310 hours. It is the fastest way from Houston to southwestern Europe.',
+          'No \u2014 no airline operates a Houston\u2013Madrid nonstop. Iberia and other carriers sell the route with one stop, typically about 13\u201318 hours in total.',
       },
       {
         question: 'Do I need a visa for Spain?',
@@ -820,7 +820,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       },
     ],
     bookingChecklist: [
-      'Compare the Iberia nonstop vs one-stop options \u2014 the premium is often modest.',
+      'Compare one-stop options on total travel time and connection length \u2014 there is no nonstop on this route.',
       'For summer book 2\u20134 months ahead; winter 6\u20138 weeks is fine.',
       'No visa needed for US tourists (Schengen 90/180 rule) \u2014 just a valid passport.',
       'Allow 2+ hours for connections at Barajas; it is a big airport.',
@@ -842,7 +842,7 @@ export const HOUSTON_ROUTES: Record<string, HoustonRouteDetails> = {
       'Fares follow the northern-European calendar: late April\u2013May (tulip season) and summer are peak; November\u2013February is the value window \u2014 gray but cheap, with Christmas markets as the consolation prize. KLM\u2019s nonstop usually prices competitively against one-stop routings, which is not always true on other routes.',
     ],
     airlines:
-      'KLM operates the nonstop from IAH (with United codeshares). One-stop alternatives include United via Newark/Washington, American via Dallas or Philadelphia, and routings via London, Paris, or Frankfurt. Price the KLM nonstop first \u2014 it is often within striking distance of the cheapest one-stop, making it the obvious pick.',
+      'KLM operates the nonstop from IAH (its transatlantic codeshare partners are Delta, Air France, and Virgin Atlantic \u2014 not United). One-stop alternatives include United via Newark/Washington, American via Dallas or Philadelphia, and routings via London, Paris, or Frankfurt. Price the KLM nonstop first \u2014 it is often within striking distance of the cheapest one-stop, making it the obvious pick.',
     bestTimeToBook:
       'For tulip season (mid-Apr\u2013early May) and summer, book 2\u20134 months ahead. For winter (Nov\u2013Feb), 6\u20138 weeks is usually enough. September\u2013October is the sweet spot: decent weather, thinner crowds, softer fares.',
     moneyTips: [

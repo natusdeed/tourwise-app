@@ -26,6 +26,11 @@ const faqs = [
       'Not always, but many first-timers prefer a guide for border crossings, security briefings, and historical context at biblical sites.',
   },
   {
+    question: 'Do US citizens need a visa for Israel?',
+    answer:
+      'US citizens are visa-exempt for visits of up to 90 days, but since 1 January 2025 they must hold an approved ETA-IL before travel. Apply on the official Israel entry site (israel-entry.piba.gov.il) at least 72 hours in advance \u2014 do not leave it until the airport.',
+  },
+  {
     question: 'Which US hubs have the smoothest connections?',
     answer:
       'NYC/IAD/ATL/MIA/FRA or IST combos are common depending on carriers. Aim for overnight eastbound hops to steal a workable arrival day.',
